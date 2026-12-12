@@ -1,0 +1,27 @@
+# Virtual Environments
+venv/
+env/
+.venv/
+
+# Python Bytecode & Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Streamlit Local Config/Secrets
+.streamlit/secrets.toml
+
+# Environment Variables
+.env
+
+# IDE & Editor Settings
+.vscode/
+.idea/
+
+# OS-generated Files
+.DS_Store
+Thumbs.db
+
+# Sample/Test Videos (optional, keeps repo lightweight)
+*.mp4
+*.avi
